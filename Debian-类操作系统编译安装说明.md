@@ -56,11 +56,11 @@ If you are able and willing to maintain the software package deb work (for examp
 安装
 ---
 
-**执行`install.sh`安装脚本
+**执行`install.sh`安装脚本**
 
-    ```bash
-    sudo ./install.sh
-    ```
+```bash
+sudo ./install.sh
+```
 
 
 升级
