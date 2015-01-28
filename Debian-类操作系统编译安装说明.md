@@ -16,8 +16,8 @@ If you are able and willing to maintain the software package deb work (for examp
 
     ```bash
     sudo apt-get install git build-essential devscripts
-    sudo apt-get install libqt5core5a libqt5gui5 libqt5network5 libqt5webkit5-dev libqt5widgets5 qt5-qmake
-    sudo apt-get install openbox razorqt-panel
+    sudo apt-get install libqt5core5a libqt5gui5 libqt5network5 libqt5webkit5-dev
+    sudo apt-get install libqt5widgets5 qt5-qmake openbox razorqt-panel
     ```
 
     Debian 7 用户请注意，你需要切换到 Debian 8 源，[[切换到 Debian 8 源方法]]
