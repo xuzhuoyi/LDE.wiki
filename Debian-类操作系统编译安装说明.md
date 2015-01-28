@@ -15,8 +15,10 @@ If you are able and willing to maintain the software package deb work (for examp
 1. **安装必备的软件**。
 
     ```bash
-    sudo apt-get install git build-essential devscripts qt5-default
+    sudo apt-get install git build-essential devscripts libqt5core5a libqt5gui5 libqt5network5 libqt5webkit5-dev libqt5widgets5 qt5-qmake openbox razorqt-panel
     ```
+
+    Debian 7 用户请注意，你需要切换到 Debian 8 源，[[Debian 8 源切换方法]]
 
 2. **下载源代码**。
 
