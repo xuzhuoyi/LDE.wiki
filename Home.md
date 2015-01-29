@@ -4,7 +4,7 @@ LDE，全名为 L Desktop Environment，可在 i386/amd64/mipsel(龙芯)/armv5/a
 
 ### 安装与编译
 
-* Arch Linux: 可以成功编译安装
+* Arch Linux: 可以成功编译安装，[[使用 AUR 安装方法]]
 * openSUSE: 可以成功编译安装
 * Debian, Ubuntu: 可以成功编译安装，[[Debian 类操作系统编译安装说明]]
 * Gentoo: 正在测试中
